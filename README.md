@@ -15,7 +15,7 @@ contradicting each other, and knowing what to start next. That is what these do.
 ## Install
 
 ```
-/plugin marketplace add AaronMachin/claude-skills
+/plugin marketplace add a-machin/claude-skills
 ```
 
 then, as a separate command:
